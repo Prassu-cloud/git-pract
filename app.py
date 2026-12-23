@@ -1,2 +1,2 @@
-thistuple = ("apple", "banana", "cherry")
+thistuple = ("prassu", "bana", "cherry")
 print(thistuple)
